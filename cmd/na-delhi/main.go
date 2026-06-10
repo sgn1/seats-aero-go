@@ -20,13 +20,13 @@ var northAmericaDefault = []string{
 
 func main() {
 	var (
-		source = flag.String("source", "aeroplan", "Seats.aero source program (e.g. aeroplan, united)")
+		source  = flag.String("source", "aeroplan", "Seats.aero source program (e.g. aeroplan, united)")
 		origins = flag.String("origins", strings.Join(northAmericaDefault, ","), "comma-separated origin airports")
-		dest = flag.String("dest", "DEL", "destination airport")
-		start = flag.String("start", time.Now().Format("2006-01-02"), "start date YYYY-MM-DD")
-		end = flag.String("end", time.Now().AddDate(0, 1, 0).Format("2006-01-02"), "end date YYYY-MM-DD")
-		cabins = flag.String("cabins", "business,first", "comma-separated cabins")
-		take = flag.Int("take", 500, "max results per call (10..1000)")
+		dest    = flag.String("dest", "DEL", "destination airport")
+		start   = flag.String("start", time.Now().Format("2006-01-02"), "start date YYYY-MM-DD")
+		end     = flag.String("end", time.Now().AddDate(0, 1, 0).Format("2006-01-02"), "end date YYYY-MM-DD")
+		cabins  = flag.String("cabins", "business,first", "comma-separated cabins")
+		take    = flag.Int("take", 500, "max results per call (10..1000)")
 	)
 	flag.Parse()
 
